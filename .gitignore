@@ -1,0 +1,25 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+/app
+
+# Output & coverage
+*.out
+coverage.*
+
+# Vendor
+/vendor/
+
+# IDE/editor configs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+*.log
+
+# Dependency files (Go modules)
+/go.sum
